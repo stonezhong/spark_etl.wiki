@@ -16,10 +16,10 @@ This job submitter submit job via [Livy REST APIs](https://livy.incubator.apache
 To config this job submitter, you need the following configs:
 <table>
     <tr>
-        <td>key</td>
-        <td>type</td>
-        <td>example</td>
-        <td>description</td>
+        <th>key</th>
+        <th>type</th>
+        <th>example</th>
+        <th>description</th>
     </tr>
     <tr>
         <td>service_url</td>
