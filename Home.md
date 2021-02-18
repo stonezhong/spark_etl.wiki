@@ -24,19 +24,19 @@ To config this job submitter, you need the following configs:
     <tr>
         <td>service_url</td>
         <td>string</td>
-        <td>http://10.0.0.18:60008/</td>
+        <td><code>http://10.0.0.18:60008/</code></td>
         <td>The endpoint for the livy service</td>
     </tr>
     <tr>
         <td>username</td>
         <td>string</td>
-        <td>root</td>
-        <td>The livy username</td>
+        <td><code>root</code></td>
+        <td>The livy username, if missing, it will access livy API without username and password</td>
     </tr>
     <tr>
         <td>password</td>
         <td>string</td>
-        <td>changeme</td>
+        <td><code>changeme</code></td>
         <td>The livy user's password</td>
     </tr>
     <tr>
