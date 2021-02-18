@@ -108,7 +108,31 @@ This deployer deploys an spark-etl application to HDFS.
     </tr>
 </table>
 
-## spark_etl.deployers.s3_deployer
+## spark_etl.deployers.S3Deployer
+It deploys the spark-etl application to AWS S3 bucket.
+
+Configurations:
+<table>
+    <tr>
+        <th>key</th>
+        <th>type</th>
+        <th>example</th>
+        <th>description</th>
+    </tr>
+    <tr>
+        <td>aws_access_key_id</td>
+        <td>string</td>
+        <td><code>XXX</code></td>
+        <td>Your AWS access key id</td>
+    </tr>
+    <tr>
+        <td>aws_secret_access_key</td>
+        <td>string</td>
+        <td><code>XXX</code></td>
+        <td>Your AWS secret access key</td>
+    </tr>
+</table>
+
 ## spark_etl.vendors.oracle.dataflow_job_deployer
 ## spark_etl.vendors.local.LocalDeployer
 
