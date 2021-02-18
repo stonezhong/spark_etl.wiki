@@ -57,6 +57,12 @@ To config this job submitter, you need the following configs:
         <td><code>hdfs:///beta/etl/runs</code></td>
         <td>The base directory for the run, the run directory for the job is actually a subdir with run-id, in the above case, it would be hdfs:///beta/etl/runs/{run-id}</td>
     </tr>
+    <tr>
+        <td>base_lib_dir</td>
+        <td>string, optional</td>
+        <td><code>/home/hadoop/jobs</code></td>
+        <td>Specifies where do we extract the lib.zip. If missing, we extract it to {current_dir}/{run-id}/python_libs, otherwise, we extract it to {base_lib_dir}/{run-id}/python_libs</td>
+    </tr>
 </table>
 
 ## spark_etl.vendors.local.pyspark_job_submitter
