@@ -140,6 +140,31 @@ Configurations:
 </table>
 
 ## spark_etl.vendors.oracle.DataflowDeployer
+It deploys spark-etl application to Oracle OCI DataFlow Service.
+
+Configurations:
+<table>
+    <tr>
+        <th>key</th>
+        <th>type</th>
+        <th>example</th>
+        <th>description</th>
+    </tr>
+    <tr>
+        <td>region</td>
+        <td>string</td>
+        <td><code>IAD</code></td>
+        <td>The OCI region where the application lives</td>
+    </tr>
+    <tr>
+        <td>dataflow.compartment_id</td>
+        <td>string</td>
+        <td><code>ocid1.tenancy.oc1..aaaaaaaax7td4zfyexbwdz3tvcgsolgtw5okcvmnzpjryfzfgpvoamk74t3a</code></td>
+        <td>The id of the compartment where this application belongs to</td>
+    </tr>
+</table>
+
+
 ## spark_etl.vendors.local.LocalDeployer
 It deploys spark-etl application to local file system, mainly work with PySparkJobSubmitter together.
 
