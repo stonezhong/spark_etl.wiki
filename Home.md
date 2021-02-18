@@ -4,7 +4,7 @@
     * [spark_etl.job_submitters.LivyJobSubmitter](#spark_etljob_submitterslivyjobsubmitter)
     * [spark_etl.vendors.local.PySparkJobSubmitter](#spark_etlvendorslocalpysparkjobsubmitter)
     * [spark_etl.vendors.oracle.dataflow_job_submitter](#spark_etlvendorsoracledataflow_job_submitter)
-* [Job Deployer](#Job-Deployer)
+* [Job Deployer Classes](#job-deployer-classes)
     * [spark_etl.deployers.HDFSDeployer](#spark_etldeployershdfsdeployer)
     * [spark_etl.deployers.S3Deployer](#spark_etldeployerss3deployer)
     * [spark_etl.vendors.oracle.dataflow_job_deployer](#)
