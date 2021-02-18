@@ -49,7 +49,7 @@ To config this job submitter, you need the following configs:
         <td>stage_dir</td>
         <td>string</td>
         <td><code>/root/.stage</code></td>
-        <td>A local directory path on the bridge host, you can omit it for now since we haven't implemented the download yarn log yet</td>
+        <td>Any file need to upload to HDFS will be staged here and then upload to HDFS, and file download from HDFS will be saved to here, and then scp to client</td>
     </tr>
     <tr>
         <td>run_dir</td>
