@@ -22,10 +22,40 @@ To config this job submitter, you need the following configs:
         <td>description</td>
     </tr>
     <tr>
-        <td>deployment_location</td>
+        <td>service_url</td>
         <td>string</td>
-        <td>hdfs:///etl/type</td>
-        <td>description</td>
+        <td>http://10.0.0.18:60008/</td>
+        <td>The endpoint for the livy service</td>
+    </tr>
+    <tr>
+        <td>username</td>
+        <td>string</td>
+        <td>root</td>
+        <td>The livy username</td>
+    </tr>
+    <tr>
+        <td>password</td>
+        <td>string</td>
+        <td>changeme</td>
+        <td>The livy user's password</td>
+    </tr>
+    <tr>
+        <td>bridge</td>
+        <td>string</td>
+        <td>spnode1</td>
+        <td>bridge host machine name. You can omit it for now. In the future, we will use this host to run yarn log and download the log file to client</td>
+    </tr>
+    <tr>
+        <td>stage_dir</td>
+        <td>string</td>
+        <td>/root/.stage</td>
+        <td>A local directory path on the bridge host, you can omit it for now since we haven't implemented the download yarn log yet</td>
+    </tr>
+    <tr>
+        <td>run_dir</td>
+        <td>string</td>
+        <td>hdfs:///beta/etl/runs</td>
+        <td>The base directory for the run, the run directory for the job is actually a subdir with run-id, in the above case, it would be hdfs:///beta/etl/runs/{run-id}</td>
     </tr>
 </table>
 
