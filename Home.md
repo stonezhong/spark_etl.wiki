@@ -162,6 +162,24 @@ Configurations:
         <td><code>ocid1.tenancy.oc1..aaaaaaaax7td4zfyexbwdz3tvcgsolgtw5okcvmnzpjryfzfgpvoamk74t3a</code></td>
         <td>The id of the compartment where this application belongs to</td>
     </tr>
+    <tr>
+        <td>dataflow.driver_shape</td>
+        <td>string</td>
+        <td><code>VM.Standard2.1</code></td>
+        <td>The VM shape for the driver</td>
+    </tr>
+    <tr>
+        <td>dataflow.executor_shape</td>
+        <td>string</td>
+        <td><code>VM.Standard2.1</code></td>
+        <td>The VM shape for all executors</td>
+    </tr>
+    <tr>
+        <td>dataflow.num_executors</td>
+        <td>integer</td>
+        <td><code>1</code></td>
+        <td>The number of executors, at least need to be 1</td>
+    </tr>
 </table>
 
 
