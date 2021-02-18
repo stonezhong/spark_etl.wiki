@@ -66,6 +66,22 @@ To config this job submitter, you need the following configs:
 </table>
 
 ## spark_etl.vendors.local.PySparkJobSubmitter
+<table>
+    <tr>
+        <th>key</th>
+        <th>type</th>
+        <th>example</th>
+        <th>description</th>
+    </tr>
+    <tr>
+        <td>run_dir</td>
+        <td>string</td>
+        <td><code>/home/stonezhong/etl_lab/runs</code></td>
+        <td>the base directory for all runs</td>
+    </tr>
+</table>
+
+
 ## spark_etl.vendors.oracle.dataflow_job_submitter
 
 # Job Deployer
@@ -96,4 +112,4 @@ This deployer deploys an spark-etl application to HDFS.
 ## spark_etl.vendors.oracle.dataflow_job_deployer
 ## spark_etl.vendors.local.LocalDeployer
 
-
+There is no configuration needed.
