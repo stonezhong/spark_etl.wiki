@@ -1,7 +1,7 @@
 # Welcome to the spark_etl wiki!
 
 * [Job Submitter](#Job-Submitter)
-    * [spark_etl.job_submitters.LivyJobSubmitter](#spark_etljob_submitterslivy_job_submitterlivyjobsubmitter)
+    * [spark_etl.job_submitters.LivyJobSubmitter](#spark_etljob_submitterslivyjobsubmitter)
     * [spark_etl.vendors.local.pyspark_job_submitter](#spark_etlvendorslocalpyspark_job_submitter)
     * [spark_etl.vendors.oracle.dataflow_job_submitter](#spark_etlvendorsoracledataflow_job_submitter)
 * [Job Deployer](#Job-Deployer)
@@ -43,7 +43,7 @@ To config this job submitter, you need the following configs:
         <td>bridge</td>
         <td>string</td>
         <td>spnode1</td>
-        <td>bridge host machine name. You can omit it for now. In the future, we will use this host to run yarn log and download the log file to client</td>
+        <td>bridge host machine name. This host MUST have hdfs command installed and can access HDFS via hdfs command</td>
     </tr>
     <tr>
         <td>stage_dir</td>
