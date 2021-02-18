@@ -42,19 +42,19 @@ To config this job submitter, you need the following configs:
     <tr>
         <td>bridge</td>
         <td>string</td>
-        <td>spnode1</td>
+        <td><code>spnode1</code></td>
         <td>bridge host machine name. This host MUST have hdfs command installed and can access HDFS via hdfs command</td>
     </tr>
     <tr>
         <td>stage_dir</td>
         <td>string</td>
-        <td>/root/.stage</td>
+        <td><code>/root/.stage</code></td>
         <td>A local directory path on the bridge host, you can omit it for now since we haven't implemented the download yarn log yet</td>
     </tr>
     <tr>
         <td>run_dir</td>
         <td>string</td>
-        <td>hdfs:///beta/etl/runs</td>
+        <td><code>hdfs:///beta/etl/runs</code></td>
         <td>The base directory for the run, the run directory for the job is actually a subdir with run-id, in the above case, it would be hdfs:///beta/etl/runs/{run-id}</td>
     </tr>
 </table>
