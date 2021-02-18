@@ -70,6 +70,28 @@ To config this job submitter, you need the following configs:
 
 # Job Deployer
 ## spark_etl.deployers.HDFSDeployer
+This deployer deploys an spark-etl application to HDFS.
+<table>
+    <tr>
+        <th>key</th>
+        <th>type</th>
+        <th>example</th>
+        <th>description</th>
+    </tr>
+    <tr>
+        <td>bridge</td>
+        <td>string</td>
+        <td><code>spnode1</code></td>
+        <td>bridge host machine name. This host MUST have hdfs command installed and can access HDFS via hdfs command</td>
+    </tr>
+    <tr>
+        <td>stage_dir</td>
+        <td>string</td>
+        <td><code>/root/.stage</code></td>
+        <td>Any file need to upload to HDFS will be staged here and then upload to HDFS, and file download from HDFS will be saved to here, and then scp to client</td>
+    </tr>
+</table>
+
 ## spark_etl.deployers.s3_deployer
 ## spark_etl.vendors.oracle.dataflow_job_deployer
 ## spark_etl.vendors.local.job_deployer
