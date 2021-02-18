@@ -159,7 +159,7 @@ Configurations:
     <tr>
         <td>dataflow.compartment_id</td>
         <td>string</td>
-        <td><code>ocid1.tenancy.oc1..aaaaaaaax7td4zfyexbwdz3tvcgsolgtw5okcvmnzpjryfzfgpvoamk74t3a</code></td>
+        <td><code>ocid1.tenancy.oc1..aaaa...</code></td>
         <td>The id of the compartment where this application belongs to</td>
     </tr>
     <tr>
