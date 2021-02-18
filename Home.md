@@ -8,7 +8,7 @@
     * [spark_etl.deployers.HDFSDeployer](#spark_etldeployershdfsdeployer)
     * [spark_etl.deployers.S3Deployer](#spark_etldeployerss3deployer)
     * [spark_etl.vendors.oracle.dataflow_job_deployer](#)
-    * [spark_etl.vendors.local.job_deployer](#)
+    * [spark_etl.vendors.local.LocalDeployer](#spark_etlvendorslocallocaldeployer)
 
 # Job Submitter
 ## spark_etl.job_submitters.LivyJobSubmitter
@@ -138,4 +138,5 @@ Configurations:
 ## spark_etl.vendors.oracle.dataflow_job_deployer
 ## spark_etl.vendors.local.LocalDeployer
 
+It deploys spark-etl application to local file system, mainly work with PySparkJobSubmitter together.
 There is no configuration needed.
