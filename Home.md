@@ -29,13 +29,13 @@ To config this job submitter, you need the following configs:
     </tr>
     <tr>
         <td>username</td>
-        <td>string</td>
+        <td>string, optional</td>
         <td><code>root</code></td>
         <td>The livy username, if missing, it will access livy API without username and password</td>
     </tr>
     <tr>
         <td>password</td>
-        <td>string</td>
+        <td>string, optional</td>
         <td><code>changeme</code></td>
         <td>The livy user's password</td>
     </tr>
