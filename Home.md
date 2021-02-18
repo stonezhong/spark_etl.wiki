@@ -1,7 +1,7 @@
 # Welcome to the spark_etl wiki!
 
 * [Job Submitter](#Job-Submitter)
-    * [spark_etl.job_submitters.livy_job_submitter.LivyJobSubmitter](#spark_etljob_submitterslivy_job_submitterlivyjobsubmitter)
+    * [spark_etl.job_submitters.LivyJobSubmitter](#spark_etljob_submitterslivy_job_submitterlivyjobsubmitter)
     * [spark_etl.vendors.local.pyspark_job_submitter](#spark_etlvendorslocalpyspark_job_submitter)
     * [spark_etl.vendors.oracle.dataflow_job_submitter](#spark_etlvendorsoracledataflow_job_submitter)
 * [Job Deployer](#Job-Deployer)
@@ -11,7 +11,7 @@
     * [spark_etl.vendors.local.job_deployer](#)
 
 # Job Submitter
-## spark_etl.job_submitters.livy_job_submitter.LivyJobSubmitter
+## spark_etl.job_submitters.LivyJobSubmitter
 This job submitter submit job via [Livy REST APIs](https://livy.incubator.apache.org/docs/latest/rest-api.html).
 To config this job submitter, you need the following configs:
 <table>
