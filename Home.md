@@ -66,6 +66,8 @@ To config this job submitter, you need the following configs:
 </table>
 
 ## spark_etl.vendors.local.PySparkJobSubmitter
+It submits to local pyspark. Assuming you have JRE and pyspark package installed.
+
 <table>
     <tr>
         <th>key</th>
