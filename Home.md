@@ -85,8 +85,30 @@ Configurations:
     </tr>
 </table>
 
-
 ## spark_etl.vendors.oracle.DataflowJobSubmitter
+It submits job to Oracle OCI DataFlow Service.
+
+Configurations:
+<table>
+    <tr>
+        <th>key</th>
+        <th>type</th>
+        <th>example</th>
+        <th>description</th>
+    </tr>
+    <tr>
+        <td>region</td>
+        <td>string</td>
+        <td><code>IAD</code></td>
+        <td>The OCI region you application is deployed</td>
+    </tr>
+    <tr>
+        <td>run_base_dir</td>
+        <td>string</td>
+        <td><code>oci://dataflow-runs@idrnu3akjpv5/prod_hwd</code></td>
+        <td>The base location for the run directory</td>
+    </tr>
+</table>
 
 # Job Deployer Classes
 ## spark_etl.deployers.HDFSDeployer
