@@ -13,6 +13,7 @@
 # Job Submitter Classes
 ## spark_etl.job_submitters.LivyJobSubmitter
 It submit job via [Livy REST APIs](https://livy.incubator.apache.org/docs/latest/rest-api.html).
+
 Configurations:
 <table>
     <tr>
@@ -67,6 +68,7 @@ Configurations:
 
 ## spark_etl.vendors.local.PySparkJobSubmitter
 It submits job to local pyspark. Assuming you have JRE and pyspark package installed.
+
 Configurations:
 <table>
     <tr>
@@ -88,7 +90,8 @@ Configurations:
 
 # Job Deployer Classes
 ## spark_etl.deployers.HDFSDeployer
-It deploys an spark-etl application to HDFS.
+It deploys spark-etl application to HDFS.
+
 Configurations:
 <table>
     <tr>
@@ -112,7 +115,8 @@ Configurations:
 </table>
 
 ## spark_etl.deployers.S3Deployer
-It deploys a spark-etl application to AWS S3 bucket.
+It deploys spark-etl application to AWS S3 bucket.
+
 Configurations:
 <table>
     <tr>
@@ -137,6 +141,6 @@ Configurations:
 
 ## spark_etl.vendors.oracle.dataflow_job_deployer
 ## spark_etl.vendors.local.LocalDeployer
-
 It deploys spark-etl application to local file system, mainly work with PySparkJobSubmitter together.
+
 There is no configuration needed.
