@@ -327,7 +327,7 @@ pip install oci oci-core
 Second, you need to update myapp/requirements.txt, add oci-core==0.0.13 as dependency.
 **A rebuild of app is sometimes needed when shifting to different platform, as your app may has extra dependency in different platforms**
 
-File: config_oci.json
+File: config_oci_noip.json
 ```
 {
     "deployer": {
@@ -382,7 +382,7 @@ File: config_oci.json
 To deploy the application:
 ```
 ./etl.py -a deploy \
-    -c config_oci.json \
+    -c config_oci_noip.json \
     --build-dir ./myapp/build \
     --deploy-dir oci://dataflow-apps@idrnu3akjpv5/testapps/myapp
 ```
@@ -390,7 +390,7 @@ To deploy the application:
 To run the application
 ```
 ./etl.py -a run \
-    -c config_oci.json \
+    -c config_oci_noip.json \
     --deploy-dir oci://dataflow-apps@idrnu3akjpv5/testapps/myapp \
     --version 1.0.0.1
 ```
@@ -404,7 +404,7 @@ pip install oci oci-core
 Second, you need to update myapp/requirements.txt, add oci-core==0.0.13 as dependency.
 **A rebuild of app is sometimes needed when shifting to different platform, as your app may has extra dependency in different platforms**
 
-File: config_oci.json
+File: config_oci_ip.json
 ```
 {
     "deployer": {
@@ -439,7 +439,7 @@ File: config_oci.json
 To deploy the application:
 ```
 ./etl.py -a deploy \
-    -c config_oci.json \
+    -c config_oci_ip.json \
     --build-dir ./myapp/build \
     --deploy-dir oci://dataflow-apps@idrnu3akjpv5/testapps/myapp
 ```
@@ -447,7 +447,7 @@ To deploy the application:
 To run the application
 ```
 ./etl.py -a run \
-    -c config_oci.json \
+    -c config_oci_ip.json \
     --deploy-dir oci://dataflow-apps@idrnu3akjpv5/testapps/myapp \
     --version 1.0.0.1
 ```
