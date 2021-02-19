@@ -476,8 +476,6 @@ File: config_emr.json (sensitive information has been masked)
         "args": [
             {
                 "service_url": "http://localhost:8998/",
-                "username": "root",
-                "password": "changeme",
                 "bridge": "emrmain",
                 "stage_dir": "/home/hadoop/.stage",
                 "run_dir": "s3://stonezhong-emr-runs"
