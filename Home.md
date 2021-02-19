@@ -518,7 +518,7 @@ Now, let's start a AWS EMR cluster. Here is the config:
 
 Now create a ssh tunnel for livy:
 ```
-ssh -i /mnt/DATA_DISK/ssh/keys/aws/for-emr.pem -L 8998:localhost:8998 hadoop@54.166.10.182
+ssh -i /mnt/DATA_DISK/ssh/keys/aws/for-emr.pem -L 8998:localhost:8998 hadoop@34.239.102.41
 ```
 
 To run the application
