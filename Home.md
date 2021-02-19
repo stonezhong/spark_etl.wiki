@@ -304,3 +304,13 @@ File: config_hdfs.json
     }
 }
 ```
+
+To deploy the application:
+```
+./etl.py -a deploy -c config_hdfs.json --build-dir ./myapp/build --deploy-dir hdfs:///etl/apps/myapp
+```
+
+To run the application
+```
+./etl.py -a run -c config_hdfs.json --deploy-dir hdfs:///etl/apps/myapp    --version 1.0.0.1
+```
