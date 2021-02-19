@@ -271,3 +271,36 @@ To run the application
 ```
 ./etl.py -a run -c config_local.json --deploy-dir /home/stonezhong/etl_lab/apps/myapp    --version 1.0.0.1
 ```
+
+## Deploy and run application with in premise Spark Cluster
+File: config_hdfs.json
+```
+{
+    "deployer": {
+        "class": "spark_etl.deployers.HDFSDeployer",
+        "args": [
+            {
+                "bridge": "spnode1",
+                "stage_dir": "/root/.stage"
+            }
+        ]
+    },
+    "job_submitter": {
+        "class": "spark_etl.job_submitters.LivyJobSubmitter",
+        "args": [
+            {
+                "service_url": "http://10.0.0.18:60008/",
+                "bridge": "spnode1",
+                "stage_dir": "/root/.stage",
+                "run_dir": "hdfs:///etl/runs"
+            }
+        ]
+    },
+    "job_run_options": {
+        "conf": {
+            "spark.yarn.appMasterEnv.PYSPARK_PYTHON": "python3",
+            "spark.executorEnv.PYSPARK_PYTHON": "python3"
+        }
+    }
+}
+```
