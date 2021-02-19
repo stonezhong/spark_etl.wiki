@@ -385,5 +385,8 @@ To deploy the application:
 
 To run the application
 ```
-./etl.py -a run -c config_oci.json --deploy-dir hdfs:///etl/apps/myapp    --version 1.0.0.1
+./etl.py -a run \
+    -c config_oci.json \
+    --deploy-dir oci://dataflow-apps@idrnu3akjpv5/testapps/myapp \
+    --version 1.0.0.1
 ```
