@@ -12,7 +12,7 @@
 * [Demos](#demos)
     * [Prepare](#prepare)
     * [Build Application](#build-application)
-    * [Deploy and run application with PySpark](#)
+    * [Deploy and run application with PySpark](#deploy-and-run-application-with-pyspark)
 
 # Job Submitter Classes
 ## spark_etl.job_submitters.LivyJobSubmitter
