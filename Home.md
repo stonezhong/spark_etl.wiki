@@ -320,7 +320,7 @@ To run the application
 ## Deploy and run application with Oracle OCI DataFlow
 First, you need to install oci
 ```
-pip install oci
+pip install oci oci-core
 ```
 
 File: config_oci.json
