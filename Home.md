@@ -516,6 +516,17 @@ Now, let's start a AWS EMR cluster. Here is the config:
 * Logging: Use s3://stonezhong-emr-logging/
 * EC2 key pair: for-emr
 
+Create an entry in your ssh config file
+* ip is the master's IP, you can find that in the EMR-AWS console
+* for-emr.pem is the certificate you set when you create the cluster.
+
+```
+Host emrmain
+    HostName 34.239.102.41
+    User hadoop
+    IdentityFile /mnt/DATA_DISK/ssh/keys/aws/for-emr.pem
+```
+
 Now create a ssh tunnel for livy:
 ```
 ssh -i /mnt/DATA_DISK/ssh/keys/aws/for-emr.pem -L 8998:localhost:8998 hadoop@34.239.102.41
