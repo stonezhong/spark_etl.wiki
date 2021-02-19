@@ -16,6 +16,7 @@
     * [Deploy and run application with on premise Spark Cluster](#deploy-and-run-application-with-on-premise-spark-cluster)
     * [Deploy and run application with Oracle OCI DataFlow without instance principle](#deploy-and-run-application-with-oracle-oci-dataflow-without-instance-principle)
     * [Deploy and run application with Oracle OCI DataFlow with instance principle](#deploy-and-run-application-with-oracle-oci-dataflow-with-instance-principle)
+    * [Deploy and run application with AWS EMR](#deploy-and-run-application-with-aws-emr)
 
 # Job Submitter Classes
 ## spark_etl.job_submitters.LivyJobSubmitter
