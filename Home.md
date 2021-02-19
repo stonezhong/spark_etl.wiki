@@ -318,10 +318,13 @@ To run the application
 ```
 
 ## Deploy and run application with Oracle OCI DataFlow
-First, you need to install oci
+First, you need to install oci-core to your virtual environment you just created
 ```
 pip install oci oci-core
 ```
+
+Second, you need to update myapp/requirements.txt, add oci-core==0.0.13 as dependency.
+**A rebuild of app is sometimes needed when shifting to different platform, as your app may has extra dependency in different platforms**
 
 File: config_oci.json
 ```
