@@ -508,6 +508,14 @@ To deploy the application:
     --deploy-dir s3://stonezhong-emr-apps/myapp
 ```
 
+Now, let's start a AWS EMR cluster. Here is the config:
+* Release is emr-6.2.0, choose Hadoop 3.2.1, Spark 3.0.1, and Livy 0.7.0
+* After last step completes: Clusters enters waiting state
+* master : 1 instance, m4.large
+* Core: 2 instances, m4.large
+* Logging: Use s3://stonezhong-emr-logging/
+* EC2 key pair: for-emr
+
 To run the application
 ```
 ./etl.py -a run \
