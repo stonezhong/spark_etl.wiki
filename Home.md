@@ -317,7 +317,7 @@ To run the application
 ./etl.py -a run -c config_hdfs.json --deploy-dir hdfs:///etl/apps/myapp    --version 1.0.0.1
 ```
 
-## Deploy and run application with Oracle OCI DataFlow
+## Deploy and run application with Oracle OCI DataFlow without instance principle
 First, you need to install oci-core to your virtual environment you just created
 ```
 pip install oci oci-core
