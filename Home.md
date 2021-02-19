@@ -369,3 +369,13 @@ File: config_oci.json
     }
 }
 ```
+
+To deploy the application:
+```
+./etl.py -a deploy -c config_oci.json --build-dir ./myapp/build --deploy-dir hdfs:///etl/apps/myapp
+```
+
+To run the application
+```
+./etl.py -a run -c config_oci.json --deploy-dir hdfs:///etl/apps/myapp    --version 1.0.0.1
+```
