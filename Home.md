@@ -227,7 +227,7 @@ pip install spark-etl
 ```
 
 ## Build Application
-Let build a sample application
+Let build the sample application
 ```bash
 ./etl.py -a build --app-dir ./myapp --build-dir ./myapp/build
 ```
