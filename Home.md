@@ -529,7 +529,7 @@ Host emrmain
 
 Now create a ssh tunnel for livy:
 ```
-ssh -i /mnt/DATA_DISK/ssh/keys/aws/for-emr.pem -L 8998:localhost:8998 hadoop@34.239.102.41
+ssh -L 8998:localhost:8998 emrmain
 ```
 
 To run the application
