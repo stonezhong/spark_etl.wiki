@@ -229,3 +229,26 @@ Let build a sample application
 ```bash
 ./etl.py -a build --app-dir ./myapp --build-dir ./myapp/build
 ```
+
+## Deploy and run application with PySpark
+```
+{
+    "deployer": {
+        "class": "spark_etl.vendors.local.LocalDeployer",
+        "args": [
+            {
+            }
+        ]
+    },
+    "job_submitter": {
+        "class": "spark_etl.vendors.local.PySparkJobSubmitter",
+        "args": [
+            {
+                "run_dir": "/home/stonezhong/etl_lab/runs"
+            }
+        ]
+    },
+    "job_run_options": {
+    }
+}
+```
