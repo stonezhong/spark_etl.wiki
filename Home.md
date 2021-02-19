@@ -231,6 +231,7 @@ Let build a sample application
 ```
 
 ## Deploy and run application with PySpark
+File: config_local.json
 ```
 {
     "deployer": {
@@ -251,4 +252,20 @@ Let build a sample application
     "job_run_options": {
     }
 }
+```
+
+You need to install pyspark package
+```bash
+# You also need to make sure you have Java 8
+pip install pyspark
+```
+
+To deploy the application:
+```
+./etl.py -a deploy -c config_local.json --build-dir ./myapp/build --deploy-dir /home/stonezhong/etl_lab/apps/myapp
+```
+
+To run the application
+```
+./etl.py -a run -c config_local.json --deploy-dir /home/stonezhong/etl_lab/apps/myapp    --version 1.0.0.1
 ```
