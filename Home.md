@@ -516,6 +516,11 @@ Now, let's start a AWS EMR cluster. Here is the config:
 * Logging: Use s3://stonezhong-emr-logging/
 * EC2 key pair: for-emr
 
+Now create a ssh tunnel for livy:
+```
+ssh -i /mnt/DATA_DISK/ssh/keys/aws/for-emr.pem -L 8998:localhost:8998 hadoop@54.166.10.182
+```
+
 To run the application
 ```
 ./etl.py -a run \
