@@ -11,7 +11,7 @@
     * [spark_etl.vendors.local.LocalDeployer](#spark_etlvendorslocallocaldeployer)
 * [Demos](#demos)
     * [Prepare](#prepare)
-    * [Build Application](#)
+    * [Build Application](#build-application)
     * [Deploy and run application with PySpark](#)
 
 # Job Submitter Classes
