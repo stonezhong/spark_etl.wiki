@@ -459,8 +459,11 @@ First, you need to install oci-core to your virtual environment you just created
 pip install boto3
 ```
 
-Second, you need to update common_requirements.txt, add boto3==1.17.11 as dependency.
-**A rebuild of app is sometimes needed when shifting to different platform, as your app may has extra dependency in different platforms**
+Second, you need to update common_requirements.txt, add boto3==1.17.11 as dependency. And **rebuild of app is needed**
+
+```bash
+./etl.py -a build --app-dir ./myapp --build-dir ./myapp/build
+```
 
 File: config_oci_ip.json
 ```
