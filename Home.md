@@ -213,6 +213,8 @@ It deploys spark-etl application to local file system, mainly work with PySparkJ
 There is no configuration needed.
 
 # Demos
+We are going to run a sample spark application, source code at [here](https://github.com/stonezhong/spark_etl/tree/master/examples/myapp), the demo app is very simple, it just creates a dataframe and print it out. The idea is to show how to build, deploy and run this application in various different apache spark platforms.
+
 ## Prepare
 ```bash
 git clone https://github.com/stonezhong/spark_etl.git
