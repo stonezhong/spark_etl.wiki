@@ -213,5 +213,11 @@ There is no configuration needed.
 # Demos
 ## Prepare
 ```
-
+git clone https://github.com/stonezhong/spark_etl.git
+cd spark_etl/examples
+mkdir .venv
+python3 -m venv .venv
+source .venv/bin/activate
+pip install pip setuptools --upgrade
+pip install spark-etl
 ```
