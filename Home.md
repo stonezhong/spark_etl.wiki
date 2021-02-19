@@ -532,10 +532,10 @@ Now create a ssh tunnel for livy:
 ssh -L 8998:localhost:8998 emrmain
 ```
 
-To run the application
-```
+Now run the application
+```bash
 ./etl.py -a run \
-    -c config_oci_ip.json \
-    --deploy-dir oci://dataflow-apps@idrnu3akjpv5/testapps/myapp \
+    -c config_emr.json \
+    --deploy-dir s3://stonezhong-emr-apps/myapp \
     --version 1.0.0.1
 ```
