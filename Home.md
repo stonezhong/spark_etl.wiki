@@ -214,7 +214,7 @@ There is no configuration needed.
 
 # Demos
 ## Prepare
-```
+```bash
 git clone https://github.com/stonezhong/spark_etl.git
 cd spark_etl/examples
 mkdir .venv
@@ -222,4 +222,10 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install pip setuptools --upgrade
 pip install spark-etl
+```
+
+## Build Application
+Let build a sample application
+```bash
+./etl.py -a build --app-dir ./myapp --build-dir ./myapp/build
 ```
