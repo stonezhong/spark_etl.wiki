@@ -13,7 +13,7 @@
     * [Prepare](#prepare)
     * [Build Application](#build-application)
     * [Deploy and run application with PySpark](#deploy-and-run-application-with-pyspark)
-    * [Deploy and run application with in premise Spark Cluster](#)
+    * [Deploy and run application with in premise Spark Cluster](#deploy-and-run-application-with-in-premise-spark-cluster)
 
 # Job Submitter Classes
 ## spark_etl.job_submitters.LivyJobSubmitter
