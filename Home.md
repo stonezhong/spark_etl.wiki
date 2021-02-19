@@ -66,12 +66,6 @@ Configurations:
         <td><code>hdfs:///beta/etl/runs</code></td>
         <td>The base directory for the run, the run directory for the job is actually a subdir with run-id, in the above case, it would be hdfs:///beta/etl/runs/{run-id}</td>
     </tr>
-    <tr>
-        <td>base_lib_dir</td>
-        <td>string, optional</td>
-        <td><code>/home/hadoop/jobs</code></td>
-        <td>Specifies where do we extract the lib.zip. If missing, we extract it to {current_dir}/{run-id}/python_libs, otherwise, we extract it to {base_lib_dir}/{run-id}/python_libs</td>
-    </tr>
 </table>
 
 ## spark_etl.vendors.local.PySparkJobSubmitter
@@ -486,8 +480,7 @@ File: config_emr.json (sensitive information has been masked)
                 "password": "changeme",
                 "bridge": "emrmain",
                 "stage_dir": "/home/hadoop/.stage",
-                "run_dir": "s3://stonezhong-emr-runs",
-                "base_lib_dir": "/home/hadoop/jobs"
+                "run_dir": "s3://stonezhong-emr-runs"
             }
         ]
     },
@@ -539,3 +532,4 @@ Now run the application
     --deploy-dir s3://stonezhong-emr-apps/myapp \
     --version 1.0.0.1
 ```
+You can access http://localhost:8998/ to see the output from your job.
