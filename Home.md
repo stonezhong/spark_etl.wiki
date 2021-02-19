@@ -377,7 +377,7 @@ File: config_oci.json
 
 To deploy the application:
 ```
-./etl.py -a deploy -c config_oci.json --build-dir ./myapp/build --deploy-dir hdfs:///etl/apps/myapp
+./etl.py -a deploy -c config_oci.json --build-dir ./myapp/build --deploy-dir oci://dataflow-apps@idrnu3akjpv5/testapps/myapp
 ```
 
 To run the application
