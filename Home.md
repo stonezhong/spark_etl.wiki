@@ -465,34 +465,37 @@ Second, you need to update common_requirements.txt, add `boto3==1.17.11` as depe
 ./etl.py -a build --app-dir ./myapp --build-dir ./myapp/build
 ```
 
-File: config_oci_ip.json
+File: config_emr.json (sensitive information has been masked)
 ```
 {
     "deployer": {
-        "class": "spark_etl.vendors.oracle.DataflowDeployer",
+        "class": "spark_etl.deployers.S3Deployer",
         "args": [
             {
-                "region": "IAD",
-                "dataflow": {
-                    "compartment_id": "ocid1.tenancy.oc1..aaaaaaaax7td4zfyexbwdz3tvcgsolgtw5okcvmnzpjryfzfgpvoamk74t3a",
-                    "driver_shape": "VM.Standard2.1",
-                    "executor_shape": "VM.Standard2.1",
-                    "num_executors": 1
-                }
+                "aws_access_key_id": "XXX",
+                "aws_secret_access_key": "XXX"
             }
         ]
     },
     "job_submitter": {
-        "class": "spark_etl.vendors.oracle.DataflowJobSubmitter",
+        "class": "spark_etl.job_submitters.livy_job_submitter.LivyJobSubmitter",
         "args": [
             {
-                "region": "IAD",
-                "run_base_dir": "oci://dataflow-runs@idrnu3akjpv5/test"
+                "service_url": "http://localhost:8998/",
+                "username": "root",
+                "password": "changeme",
+                "bridge": "emrmain",
+                "stage_dir": "/home/hadoop/.stage",
+                "run_dir": "s3://stonezhong-emr-runs",
+                "base_lib_dir": "/home/hadoop/jobs"
             }
         ]
     },
     "job_run_options": {
-        "display_name": "test"
+        "conf": {
+            "spark.yarn.appMasterEnv.PYSPARK_PYTHON": "python3",
+            "spark.executorEnv.PYSPARK_PYTHON": "python3"
+        }
     }
 }
 ```
