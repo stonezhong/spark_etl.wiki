@@ -233,6 +233,8 @@ Let build the sample application
 ```
 
 ## Deploy and run application with PySpark
+PySpark is a python package, it allows you to run spark job locally, without the need to setup a cluster, you can run your spark job locally.
+
 File: config_local.json
 ```
 {
