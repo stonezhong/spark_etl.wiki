@@ -451,3 +451,60 @@ To run the application
     --deploy-dir oci://dataflow-apps@idrnu3akjpv5/testapps/myapp \
     --version 1.0.0.1
 ```
+
+## Deploy and run application with AWS EMR
+First, you need to install oci-core to your virtual environment you just created
+```
+pip install boto3
+```
+
+Second, you need to update common_requirements.txt, add boto3==1.17.11 as dependency.
+**A rebuild of app is sometimes needed when shifting to different platform, as your app may has extra dependency in different platforms**
+
+File: config_oci_ip.json
+```
+{
+    "deployer": {
+        "class": "spark_etl.vendors.oracle.DataflowDeployer",
+        "args": [
+            {
+                "region": "IAD",
+                "dataflow": {
+                    "compartment_id": "ocid1.tenancy.oc1..aaaaaaaax7td4zfyexbwdz3tvcgsolgtw5okcvmnzpjryfzfgpvoamk74t3a",
+                    "driver_shape": "VM.Standard2.1",
+                    "executor_shape": "VM.Standard2.1",
+                    "num_executors": 1
+                }
+            }
+        ]
+    },
+    "job_submitter": {
+        "class": "spark_etl.vendors.oracle.DataflowJobSubmitter",
+        "args": [
+            {
+                "region": "IAD",
+                "run_base_dir": "oci://dataflow-runs@idrnu3akjpv5/test"
+            }
+        ]
+    },
+    "job_run_options": {
+        "display_name": "test"
+    }
+}
+```
+
+To deploy the application:
+```
+./etl.py -a deploy \
+    -c config_oci_ip.json \
+    --build-dir ./myapp/build \
+    --deploy-dir oci://dataflow-apps@idrnu3akjpv5/testapps/myapp
+```
+
+To run the application
+```
+./etl.py -a run \
+    -c config_oci_ip.json \
+    --deploy-dir oci://dataflow-apps@idrnu3akjpv5/testapps/myapp \
+    --version 1.0.0.1
+```
