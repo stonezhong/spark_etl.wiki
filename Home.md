@@ -503,9 +503,9 @@ File: config_emr.json (sensitive information has been masked)
 To deploy the application:
 ```
 ./etl.py -a deploy \
-    -c config_oci_ip.json \
+    -c config_emr.json \
     --build-dir ./myapp/build \
-    --deploy-dir oci://dataflow-apps@idrnu3akjpv5/testapps/myapp
+    --deploy-dir s3://stonezhong-emr-apps/myapp
 ```
 
 To run the application
