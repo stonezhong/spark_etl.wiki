@@ -22,6 +22,10 @@ bin/run_tests.sh
 
 # View Test Result
 You can open file `$PROJECT_ROOT/docs/htmlcov/index.html` in browser and see the result.
+```bash
+# In Ubuntu
+x-www-browser $PROJECT_ROOT/docs/htmlcov/index.html
+```
 
 # Generate API documents
 ```bash
