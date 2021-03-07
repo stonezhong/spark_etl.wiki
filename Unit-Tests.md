@@ -14,3 +14,8 @@ bin/setup-test-env.sh
 ```bash
 bin/run_tests.sh
 ```
+
+# Generate API documents
+```bash
+bin/generate_docs.sh
+```
