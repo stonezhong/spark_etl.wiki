@@ -14,8 +14,8 @@
     * [Build Application](#build-application)
     * [Deploy and run application with PySpark](#deploy-and-run-application-with-pyspark)
     * [Deploy and run application with on premise Spark Cluster](#deploy-and-run-application-with-on-premise-spark-cluster)
-    * [Deploy and run application with Oracle OCI DataFlow without instance principle](#deploy-and-run-application-with-oracle-oci-dataflow-without-instance-principle)
-    * [Deploy and run application with Oracle OCI DataFlow with instance principle](#deploy-and-run-application-with-oracle-oci-dataflow-with-instance-principle)
+    * [Deploy and run application with Oracle OCI DataFlow without instance principals](#deploy-and-run-application-with-oracle-oci-dataflow-without-instance-principals)
+    * [Deploy and run application with Oracle OCI DataFlow with instance principals](#deploy-and-run-application-with-oracle-oci-dataflow-with-instance-principals)
     * [Deploy and run application with AWS EMR](#deploy-and-run-application-with-aws-emr)
 
 # Job Submitter Classes
@@ -317,7 +317,7 @@ To run the application
 ./etl.py -a run -c config_hdfs.json --deploy-dir hdfs:///etl/apps/myapp    --version 1.0.0.1
 ```
 
-## Deploy and run application with Oracle OCI DataFlow without instance principle
+## Deploy and run application with Oracle OCI DataFlow without instance principals
 First, you need to install oci-core to your virtual environment you just created
 ```
 pip install oci oci-core
@@ -394,7 +394,7 @@ To run the application
     --version 1.0.0.1
 ```
 
-## Deploy and run application with Oracle OCI DataFlow with instance principle
+## Deploy and run application with Oracle OCI DataFlow with instance principals
 First, you need to install oci-core to your virtual environment you just created
 ```
 pip install oci oci-core
