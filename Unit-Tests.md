@@ -1,3 +1,8 @@
+* [Prepare](#prepare)
+* [Run unit tests](#run-unit-tests)
+* [View Test Result](#view-test-result)
+* [Generate API documents](#generate-api-documents)
+
 # Prepare
 
 You need to setup environment variable `PROJECT_ROOT`, it should point to the root directory of the library code. Here is an example:
@@ -14,6 +19,9 @@ bin/setup-test-env.sh
 ```bash
 bin/run_tests.sh
 ```
+
+# View Test Result
+You can open file `$PROJECT_ROOT/docs/htmlcov/index.html` in browser and see the result.
 
 # Generate API documents
 ```bash
