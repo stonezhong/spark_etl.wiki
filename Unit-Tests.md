@@ -9,3 +9,8 @@ Then you should setup python virtual environment for the test environment. You j
 ```bash
 bin/setup-test-env.sh
 ```
+
+# Run unit tests
+```bash
+bin/run_tests.sh
+```
