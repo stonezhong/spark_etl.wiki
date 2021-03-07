@@ -5,8 +5,8 @@
     * [spark_etl.vendors.local.PySparkJobSubmitter](#spark_etlvendorslocalpysparkjobsubmitter)
     * [spark_etl.vendors.oracle.DataflowJobSubmitter](#spark_etlvendorsoracledataflowjobsubmitter)
 * [Job Deployer Classes](#job-deployer-classes)
-    * [spark_etl.deployers.HDFSDeployer](#spark_etldeployershdfsdeployer)
-    * [spark_etl.deployers.S3Deployer](#spark_etldeployerss3deployer)
+    * [spark_etl.deployers.hdfs_deployer.HDFSDeployer](#spark_etldeployershdfsdeployer)
+    * [spark_etl.deployers.s3_deployer.S3Deployer](#spark_etldeployerss3deployer)
     * [spark_etl.vendors.oracle.DataflowDeployer](#spark_etlvendorsoracledataflowdeployer)
     * [spark_etl.vendors.local.LocalDeployer](#spark_etlvendorslocallocaldeployer)
 * [Demos](#demos)
@@ -113,7 +113,7 @@ Configurations:
 </table>
 
 # Job Deployer Classes
-## spark_etl.deployers.HDFSDeployer
+## spark_etl.deployers.hdfs_deployer.HDFSDeployer
 It deploys spark-etl application to HDFS.
 
 Configurations:
@@ -138,7 +138,7 @@ Configurations:
     </tr>
 </table>
 
-## spark_etl.deployers.S3Deployer
+## spark_etl.deployers.s3_deployer.S3Deployer
 It deploys spark-etl application to AWS S3 bucket.
 
 Configurations:
