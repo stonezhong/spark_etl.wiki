@@ -25,6 +25,7 @@ bin/run_tests.sh
 source ~/test/.venv/bin/activate
 python -m pytest -s ${PROJECT_ROOT}/test/spark_etl/deployers/test_s3_deployer.py
 ```
+Since the unit test result is checked in, so you can see it at [https://stonezhong.github.io/spark_etl/htmlcov/index.html](https://stonezhong.github.io/spark_etl/htmlcov/index.html)
 
 # View Test Result
 You can open file `$PROJECT_ROOT/docs/htmlcov/index.html` in browser and see the result.
