@@ -5,3 +5,7 @@ You need to setup environment variable `PROJECT_ROOT`, it should point to the ro
 export PROJECT_ROOT=~/DATA_DISK/projects/spark_etl
 ```
 
+Then you should setup python virtual environment for the test environment. You just need to do it once:
+```bash
+bin/setup-test-env.sh
+```
