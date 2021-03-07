@@ -17,7 +17,13 @@ bin/setup-test-env.sh
 
 # Run unit tests
 ```bash
+
+# run all unit tests
 bin/run_tests.sh
+
+# run a given unit test
+source ~/test/.venv/bin/activate
+python -m pytest -s ${PROJECT_ROOT}/test/spark_etl/deployers/test_s3_deployer.py
 ```
 
 # View Test Result
