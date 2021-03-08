@@ -18,6 +18,21 @@
     * [Deploy and run application with Oracle OCI DataFlow with instance principals](#deploy-and-run-application-with-oracle-oci-dataflow-with-instance-principals)
     * [Deploy and run application with AWS EMR](#deploy-and-run-application-with-aws-emr)
 
+# Job Submitters
+A job submitter is responsible to submit a job via the `run` method. If the job failed or if it failed to submit the job, it raises `SparkETLLaunchFailure` exception.
+
+You can run a job via the function below form a job submitter:
+```python
+job_submitter.run(
+    deployment_location,    # this is the location where the job is deployed to
+    options={},             # vendor specific option for jobs, different job submitter support different options
+    args={},                # the arguments you want to pass to the job
+    handlers=[],            # a list of handlers, each handler may handler ask from server while we are pulling job status
+    on_job_submitted=None,  # a callback, invoked once the job is successfully submitted
+    cli_mode=False          # launch the job in CLI (interactive mode).
+)
+```
+
 # Job Submitter Classes
 ## spark_etl.job_submitters.LivyJobSubmitter
 It submit job via [Livy REST APIs](https://livy.incubator.apache.org/docs/latest/rest-api.html).
