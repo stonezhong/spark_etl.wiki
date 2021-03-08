@@ -1,5 +1,6 @@
 # Welcome to the spark_etl wiki!
 
+* [Job Submitters](#job-submitters)
 * [Job Submitter Classes](#job-submitter-classes)
     * [spark_etl.job_submitters.LivyJobSubmitter](#spark_etljob_submitterslivyjobsubmitter)
     * [spark_etl.vendors.local.PySparkJobSubmitter](#spark_etlvendorslocalpysparkjobsubmitter)
