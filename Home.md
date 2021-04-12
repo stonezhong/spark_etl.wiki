@@ -135,6 +135,18 @@ Configurations:
         <td><code>/home/stonezhong/etl_lab/runs</code></td>
         <td>the base directory for all runs</td>
     </tr>
+    <tr>
+        <td>enable_aws_s3</td>
+        <td>bool</td>
+        <td><code>True</code></td>
+        <td>Do you want this pyspark job to access AWS S3 buckets?</td>
+    </tr>
+    <tr>
+        <td>aws_account</td>
+        <td>string</td>
+        <td>filename to a json object that contains <code>aws_access_key_id</code> and <code>aws_secret_access_key</code></td>
+        <td>If missing, we will access AWS S3 anonymously</td>
+    </tr>
 </table>
 
 ## spark_etl.vendors.oracle.DataflowJobSubmitter
