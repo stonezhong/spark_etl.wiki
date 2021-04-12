@@ -47,10 +47,10 @@ Configurations:
         <th>description</th>
     </tr>
     <tr>
-        <td>service_url</td>
+        <td>livy.host</td>
         <td>string</td>
-        <td><code>http://10.0.0.18:60008/</code></td>
-        <td>The endpoint for the livy service</td>
+        <td><code>spnode1</code></td>
+        <td>The host that runs the livy service, default value is <code>127.0.0.1</code></td>
     </tr>
     <tr>
         <td>username</td>
