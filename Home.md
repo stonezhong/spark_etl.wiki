@@ -224,16 +224,22 @@ Configurations:
         <th>description</th>
     </tr>
     <tr>
+        <td>aws_account</td>
+        <td>string</td>
+        <td><code>~/.aws/account.json</code></td>
+        <td>Optional, Your AWS account file. If you have this, you do not need aws_access_key_id and aws_secret_access_key</td>
+    </tr>
+    <tr>
         <td>aws_access_key_id</td>
         <td>string</td>
         <td><code>XXX</code></td>
-        <td>Your AWS access key id</td>
+        <td>Optional, Your AWS access key id</td>
     </tr>
     <tr>
         <td>aws_secret_access_key</td>
         <td>string</td>
         <td><code>XXX</code></td>
-        <td>Your AWS secret access key</td>
+        <td>Optional, Your AWS secret access key</td>
     </tr>
 </table>
 
