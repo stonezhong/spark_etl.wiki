@@ -62,7 +62,7 @@ Configurations:
         <td>livy.protocol</td>
         <td>string</td>
         <td><code>http</code></td>
-        <td>The protocol for livy service, either http or https, default value is <code>http</code></td>
+        <td>The protocol for livy service, either <code>http</code> or <code>https</code>, default value is <code>http</code></td>
     </tr>
     <tr>
         <td>livy.username</td>
