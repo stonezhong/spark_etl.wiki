@@ -186,6 +186,18 @@ Configurations:
         <td><code>/root/.stage</code></td>
         <td>Any file need to upload to HDFS will be staged here and then upload to HDFS, and file download from HDFS will be saved to here, and then scp to client</td>
     </tr>
+    <tr>
+        <td>ssh_config.config</td>
+        <td>string</td>
+        <td>same as <code>LivyJobSubmitter</code></td>
+        <td>/td>
+    </tr>
+    <tr>
+        <td>ssh_config.keys</td>
+        <td>string</td>
+        <td>same as <code>LivyJobSubmitter</code></td>
+        <td>/td>
+    </tr>
 </table>
 
 ## spark_etl.deployers.s3_deployer.S3Deployer
