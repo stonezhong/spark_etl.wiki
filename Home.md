@@ -103,13 +103,34 @@ Configurations:
     <tr>
         <td>ssh_config.config</td>
         <td>string</td>
-        <td></td>
+          <td>
+            <pre>
+Host router
+    HostName 10.121.243.100
+    User admin
+    IdentityFile home
+
+Host gw
+    User root
+    ProxyCommand ssh router -W 10.0.0.18:60000
+    IdentityFile home
+
+Host spnode1
+    User root
+    ProxyCommand ssh gw -W spnode1:22
+    IdentityFile home
+            </pre>
+          </td>
         <td>Customer provided ssh config, see also <code>man ssh_config</code></td>
     </tr>
     <tr>
         <td>ssh_config.keys</td>
         <td>dict</td>
-        <td><pre>{"home": "...", "aws": "..."}</pre></td>
+        <td>
+            <pre>
+{"home": "...", "aws": "..."}
+            </pre>
+          </td>
         <td>ssh keys referenced by the <code>ssh_config.config</code></td>
     </tr>
 </table>
