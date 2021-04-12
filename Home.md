@@ -104,6 +104,7 @@ Configurations:
         <td>ssh_config.config</td>
         <td>string</td>
           <td>
+              <a href="https://github.com/stonezhong/spark_etl/wiki/Sample-ssh_config-for-LivyJobSubmitter">Here is an example</a>
           </td>
         <td>Customer provided ssh config, see also <code>man ssh_config</code></td>
     </tr>
@@ -111,10 +112,8 @@ Configurations:
         <td>ssh_config.keys</td>
         <td>dict</td>
         <td>
-            <pre>
-{"home": "...", "aws": "..."}
-            </pre>
-          </td>
+            <a href="https://github.com/stonezhong/spark_etl/wiki/Sample-ssh_config-for-LivyJobSubmitter">Here is an example</a>
+        </td>
         <td>ssh keys referenced by the <code>ssh_config.config</code></td>
     </tr>
 </table>
