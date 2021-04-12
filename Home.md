@@ -104,22 +104,6 @@ Configurations:
         <td>ssh_config.config</td>
         <td>string</td>
           <td>
-            <pre><code>
-Host router
-    HostName 10.121.243.100
-    User admin
-    IdentityFile home
-
-Host gw
-    User root
-    ProxyCommand ssh router -W 10.0.0.18:60000
-    IdentityFile home
-
-Host spnode1
-    User root
-    ProxyCommand ssh gw -W spnode1:22
-    IdentityFile home
-            </code></pre>
           </td>
         <td>Customer provided ssh config, see also <code>man ssh_config</code></td>
     </tr>
