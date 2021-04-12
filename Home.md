@@ -190,13 +190,13 @@ Configurations:
         <td>ssh_config.config</td>
         <td>string</td>
         <td>same as <code>LivyJobSubmitter</code></td>
-        <td>/td>
+        <td></td>
     </tr>
     <tr>
         <td>ssh_config.keys</td>
         <td>string</td>
         <td>same as <code>LivyJobSubmitter</code></td>
-        <td>/td>
+        <td></td>
     </tr>
 </table>
 
