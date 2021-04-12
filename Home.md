@@ -50,19 +50,37 @@ Configurations:
         <td>livy.host</td>
         <td>string</td>
         <td><code>spnode1</code></td>
-        <td>The host that runs the livy service, default value is <code>127.0.0.1</code></td>
+        <td>The FQDN or IP for the host that runs the livy service, default value is <code>127.0.0.1</code></td>
     </tr>
     <tr>
-        <td>username</td>
-        <td>string, optional</td>
-        <td><code>root</code></td>
-        <td>The livy username, if missing, it will access livy API without username and password</td>
+        <td>livy.port</td>
+        <td>string</td>
+        <td><code>8998</code></td>
+        <td>The TCP port livy service listens, default value is <code>8998</code></td>
     </tr>
     <tr>
-        <td>password</td>
-        <td>string, optional</td>
-        <td><code>changeme</code></td>
-        <td>The livy user's password</td>
+        <td>livy.protocol</td>
+        <td>string</td>
+        <td><code>http</code></td>
+        <td>The protocol for livy service, either http or https, default value is <code>http</code></td>
+    </tr>
+    <tr>
+        <td>livy.username</td>
+        <td>string</td>
+        <td><code>jsmith</code></td>
+        <td>The livy username, you can omit it if you want to access livy anonymously.</td>
+    </tr>
+    <tr>
+        <td>livy.password</td>
+        <td>string</td>
+        <td><code>abc</code></td>
+        <td>The livy password, only useful if livy.username is present.</td>
+    </tr>
+    <tr>
+        <td>livy.via_tunnel</td>
+        <td>string</td>
+        <td><code>true</code></td>
+        <td>Shall we access livy using ssh tunnel? If yes, we are using the bridge as ssh tunnel.</td>
     </tr>
     <tr>
         <td>bridge</td>
@@ -81,6 +99,18 @@ Configurations:
         <td>string</td>
         <td><code>hdfs:///beta/etl/runs</code></td>
         <td>The base directory for the run, the run directory for the job is actually a subdir with run-id, in the above case, it would be hdfs:///beta/etl/runs/{run-id}</td>
+    </tr>
+    <tr>
+        <td>ssh_config.config</td>
+        <td>string</td>
+        <td></td>
+        <td>Customer provided ssh config, see also <code>man ssh_config</code></td>
+    </tr>
+    <tr>
+        <td>ssh_config.keys</td>
+        <td>dict</td>
+        <td><pre>{"home": "...", "aws": "..."}</pre></td>
+        <td>ssh keys referenced by the <code>ssh_config.config</code></td>
     </tr>
 </table>
 
