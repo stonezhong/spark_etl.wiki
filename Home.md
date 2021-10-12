@@ -147,6 +147,12 @@ Configurations:
         <td>filename to a json object that contains <code>aws_access_key_id</code> and <code>aws_secret_access_key</code></td>
         <td>If missing, we will access AWS S3 anonymously</td>
     </tr>
+    <tr>
+        <td>aws_s3_buffer_dir</td>
+        <td>string</td>
+        <td>a directory AWS S3 buffer</td>
+        <td>Required.</td>
+    </tr>
 </table>
 
 ## spark_etl.vendors.oracle.DataflowJobSubmitter
