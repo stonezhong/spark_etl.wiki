@@ -144,14 +144,18 @@ Configurations:
     <tr>
         <td>aws_account</td>
         <td>string</td>
-        <td>filename to a json object that contains <code>aws_access_key_id</code> and <code>aws_secret_access_key</code></td>
+        <td>
+            <code>"~/.aws/account.json"</code>
+            here is an example for the file:
+            <code>{"aws_access_key_id": "AKIAJOSKAN6NVMHKITJA","aws_secret_access_key": "3xTut4v7XriEJvOFXaHrU26Usmf5Xfrjk90PvfKu"}</code>
+        </td>
         <td>If missing, we will access AWS S3 anonymously</td>
     </tr>
     <tr>
         <td>aws_s3_buffer_dir</td>
         <td>string</td>
-        <td>a directory AWS S3 buffer</td>
-        <td>Required.</td>
+        <td><code>"/home/stonezhong/spark-etl-lab/src/local-lake/s3-buffer"</code></td>
+        <td>A directory AWS S3 buffer</td>
     </tr>
 </table>
 
