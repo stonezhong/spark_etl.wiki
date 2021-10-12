@@ -220,7 +220,7 @@ Configurations:
     </tr>
     <tr>
         <td>ssh_config.keys</td>
-        <td>string</td>
+        <td>dict</td>
         <td>same as <code>LivyJobSubmitter</code></td>
         <td></td>
     </tr>
