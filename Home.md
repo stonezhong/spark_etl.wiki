@@ -132,7 +132,7 @@ Configurations:
     <tr>
         <td>run_dir</td>
         <td>string</td>
-        <td><code>/home/stonezhong/etl_lab/runs</code></td>
+        <td><code>"/home/stonezhong/etl_lab/runs"</code></td>
         <td>the base directory for all runs</td>
     </tr>
     <tr>
@@ -147,7 +147,11 @@ Configurations:
         <td>
             <code>"~/.aws/account.json"</code>
             here is an example for the file:
-            <code>{"aws_access_key_id": "AKIAJOSKAN6NVMHKITJA","aws_secret_access_key": "3xTut4v7XriEJvOFXaHrU26Usmf5Xfrjk90PvfKu"}</code>
+            <pre>
+{
+    "aws_access_key_id": "AKIAJOSKAN6NVMHKITJA",
+    "aws_secret_access_key": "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"
+}</pre>
         </td>
         <td>If missing, we will access AWS S3 anonymously</td>
     </tr>
