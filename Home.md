@@ -149,8 +149,8 @@ Configurations:
             here is an example for the file:
             <pre>
 {
-    "aws_access_key_id": "AKIAJOSKAN6NVMHKITJA",
-    "aws_secret_access_key": "3xTut4v7XriEJvOFXaHrU26Usmf5Xfrjk90PvfKu"
+    "aws_access_key_id": "****",
+    "aws_secret_access_key": "****"
 }</pre>
         </td>
         <td>If missing, we will access AWS S3 anonymously</td>
